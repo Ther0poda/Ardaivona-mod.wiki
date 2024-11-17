@@ -1,0 +1,1 @@
+The alkzara is a living creature that spawns in the ardaivonan savannah and coastal overgrowth
